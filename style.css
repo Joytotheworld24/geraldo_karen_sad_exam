@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 * {
     margin: 0;
@@ -166,3 +167,173 @@ footer {
         padding: 50px 6%;
     }
 }
+=======
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff0f5;
+    color: #444;
+}
+
+header {
+    background: #e75480;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd6e3;
+}
+
+.home {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 10%;
+}
+
+.home-content h3 {
+    color: #c93d69;
+    margin-bottom: 15px;
+}
+
+.home-content h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.home-content span {
+    color: #e75480;
+}
+
+.home-content h2 {
+    margin-bottom: 15px;
+}
+
+.home-content p {
+    line-height: 1.7;
+    max-width: 600px;
+    margin: auto;
+}
+
+.btn, button {
+    display: inline-block;
+    background: #e75480;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.btn:hover, button:hover {
+    background: #c93d69;
+}
+
+section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+section h1 {
+    color: #e75480;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.content {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    line-height: 1.8;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    width: 250px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.card h2 {
+    color: #e75480;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+#contact p {
+    margin: 15px;
+}
+
+footer {
+    background: #e75480;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 13px;
+    }
+
+    .home-content h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 50px 6%;
+    }
+}
+>>>>>>> dd32a82702ddc2ad989cad3f53b470e8004f8e63
