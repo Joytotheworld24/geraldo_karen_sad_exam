@@ -1,0 +1,25 @@
+name: Website CI Checks
+
+on:
+  pull_request:
+    branches:
+      - develop
+  push:
+    branches:
+      - develop
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify required website files and syntax
+        run: |
+          test -f index.html
+          test -f style.css
+          test -f script.js
+          grep -q "<!DOCTYPE html>" index.html
+          grep -q "</html>" index.html
+          node --check script.js
